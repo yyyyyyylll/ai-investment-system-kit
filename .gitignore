@@ -1,0 +1,36 @@
+# Secrets and local credentials
+.env
+*.env
+config/*.env
+**/config/*.env
+*.key
+*.pem
+
+# Runtime output
+logs/
+*.log
+output/
+daily-watchlist-reports/
+!starter-workspace/output/
+!starter-workspace/output/.gitkeep
+
+# Local Codex/auth/cache state
+.codex/
+.codex-log/
+auth.json
+
+# Local reference material that should not be republished
+参考资料/
+docs/superpowers/plans/
+2026-06-22-投研系统搭建计划-zhiyu版.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python noise
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
